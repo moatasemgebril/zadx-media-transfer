@@ -1,0 +1,55 @@
+{
+  "project": "Noor Al-Risalah - Episode 1",
+  "topic": "Darkness in the Deep Ocean (Surah An-Nur 24:40)",
+  "target_audience": "Kids (10+) & General Family",
+  "audio_style": "No music, natural SFX only, engaging storytelling voice",
+  "total_duration": "03:05",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "timecode": "00:00-00:30",
+      "narration_ar": "تخيل أنك واقف في وسط صحراء حارة.. لا ترى أمامك إلا الرمال والشمس منذ أكثر من ألف وأربعمئة سنة. لم تكن هناك غواصات، ولا كاميرات، ولا حتى نظارات للغوص! فكيف استطاع رجل عاش في تلك الصحراء أن يصف بدقة مذهلة.. ما يحدث في أعمق نقطة مظلمة تحت المحيطات؟ مكان لم يصل إليه البشر إلا في عصرنا الحديث!",
+      "sfx": "Desert wind transitioning to deep underwater plunge and heartbeat",
+      "visual_prompt": "Cinematic transition from a vast sunlit golden desert 1400 years ago, zooming smoothly into a deep dark blue ocean abyss, dramatic lighting, ultra-realistic, 4k"
+    },
+    {
+      "scene_id": 2,
+      "timecode": "00:30-01:15",
+      "narration_ar": "هيا نركب معاً غواصة خيالية وننزل تحت سطح البحر. في البداية، نرى الشمس والأسماك الملونة. لكن كلما نزلنا أكثر.. تبدأ الألوان في الاختفاء واحداً تلو الآخر! يختفي اللون الأحمر أولاً، ثم البرتقالي، ثم الأصفر.. حتى نصل إلى عمق ألف متر! هنا.. ينتهي الضوء تماماً، ويصبح الظلام دامساً لدرجة أنك لو مددت يدك أمام عينيك.. لن تراها أبداً!",
+      "sfx": "Water bubbles, submarine pressure creak, deep water rumble",
+      "visual_prompt": "First-person view descending deep underwater in a futuristic glass submarine, sunlight fading into layers of blue, then pitch black darkness at 1000 meters, photorealistic cinematic documentary style, 4k"
+    },
+    {
+      "scene_id": 3,
+      "timecode": "01:15-02:00",
+      "narration_ar": "كان الناس قديماً يظنون أن الأمواج موجودة فقط على سطح البحر. لكن العلماء اكتشفوا مفاجأة مذهلة! في أعماق المحيطات، توجد أمواج عملاقة ومرعبة تتحرك في الظلام تحت الأمواج السطحية! تخيل: سحاب كثيف في السماء يحجب الشمس، تحته أمواج على السطح، وتحتها أمواج داخلية في القاع.. ثلاث طبقات من الظلام فوق بعضها البعض!",
+      "sfx": "Distant thunder, crashing surface waves, heavy deep ocean currents",
+      "visual_prompt": "Photorealistic cinematic cross-section view of a deep ocean: dark storm clouds at the top blocking the sun, rough surface waves in the middle, and giant hidden internal underwater waves moving in pitch blackness below, dramatic documentary lighting, 4k"
+    },
+    {
+      "scene_id": 4,
+      "timecode": "02:00-02:35",
+      "narration_ar": "الآن، اسمع هذه الآية من القرآن الكريم، وتأمل كل كلمة فيها: أَوْ كَظُلُمَاتٍ فِي بَحْرٍ لُّجِّيٍّ يَغْشَاهُ مَوْجٌ مِّن فَوْقِهِ مَوْجٌ مِّن فَوْقِهِ سَحَابٌ ۚ ظُلُمَاتٌ بَعْضُهَا فَوْقَ بَعْضٍ إِذَا أَخْرَجَ يَدَهُ لَمْ يَكَدْ يَرَاهَا. سبحان الله! موج.. من فوقه موج.. من فوقه سحاب! وصف دقيق لأعماق البحار لم يُكتشف إلا بأحدث الغواصات والأقمار الصناعية!",
+      "sfx": "Deep serene underwater ambience, subtle vocal reverb",
+      "visual_prompt": "Elegant golden Arabic calligraphy of Quran 24:40 floating gently over a serene deep dark blue underwater background, awe-inspiring, 4k"
+    },
+    {
+      "scene_id": 5,
+      "timecode": "02:35-03:05",
+      "visual_prompt": "Slow peaceful upward camera movement from the dark ocean floor breaking through the sparkling water surface into a calm twilight sky, golden glow on the horizon fading into the first stars, a single faint glowing meteorite trail crossing the sky, serene and awe-inspiring, 4k",
+      "sfx": "Gentle underwater flow fading into calm ocean breeze, soft reverent echo",
+      "on_screen_text": {
+        "ar": "تأمل في عظمة الخالق.. ﴿أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ﴾ [النساء: 82]",
+        "en": "Reflect on the Creator's Greatness... \"Do they not reflect upon the Quran?\" (4:82)",
+        "fr": "Médite sur la grandeur du Créateur... « Ne méditent-ils donc pas sur le Coran ? » (4:82)",
+        "es": "Reflexiona sobre la grandeza del Creador... «¿Acaso no reflexionan sobre el Corán?» (4:82)"
+      },
+      "narration": {
+        "ar": "توقف لحظة وتأمل في عظمة الله.. الذي أبدع هذه الأعماق السحيقة في ظلامها، وأنزل لنا في كتابه آيات تضيء عقولنا وقلوبنا، وتؤكد لنا أن هذا القرآن هو كلام الخالق العليم بكل شيء. في الحلقة القادمة من نور الرسالة، سنكتشف سراً عجيباً عن معدن لم يُخلق على الأرض! اشترك في القناة لنتفكر معاً في آيات الله.",
+        "en": "Pause for a moment and reflect on the greatness of the Creator—the One who designed these deep, dark oceans and revealed verses in His Book that illuminate our minds and hearts, proving this Quran is truly from the All-Knowing God. In the next episode of Light of the Message, we'll uncover a metal not even created on Earth! Subscribe as we reflect together on His signs.",
+        "fr": "Arrête-toi un instant et médite sur la grandeur du Créateur... Celui qui a façonné ces abysses profonds et révélé dans Son Livre des versets qui éclairent nos cœurs et nos esprits, prouvant que ce Coran vient bien du Créateur Omniscient. Dans le prochain épisode de Lumière du Message, découvre un métal qui n'a même pas été créé sur Terre ! Abonne-toi pour méditer ensemble.",
+        "es": "Detente un momento y reflexiona sobre la grandeza del Creador, Aquel que diseñó estos océanos profundos y reveló en Su Libro aleyas que iluminan nuestras mentes y corazones, demostrando que el Corán es la palabra de Dios, el Omnisciente. En el próximo episodio de Luz del Mensaje, ¡descubriremos un metal que no se creó en la Tierra! Suscríbete para reflexionar juntos."
+      }
+    }
+  ]
+}
